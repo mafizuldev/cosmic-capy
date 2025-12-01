@@ -56,7 +56,7 @@ const Hero: React.FC = () => {
            {/* Floating Image */}
            <div className="relative w-80 h-80 md:w-[500px] md:h-[500px]">
               <img 
-                src="https://picsum.photos/800/800?grayscale" 
+                src="/image.png" 
                 alt="Cosmic Capy Mascot" 
                 className="rounded-3xl shadow-2xl shadow-cyan-500/20 w-full h-full object-cover transform rotate-3 hover:rotate-0 transition-all duration-700 border-4 border-white/10"
               />
