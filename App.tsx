@@ -7,6 +7,7 @@ import Footer from './components/Footer';
 import HowToBuy from './components/HowToBuy';
 import Community from './components/Community';
 import FAQ from './components/FAQ';
+import WhatsAppButton from './components/WhatsAppButton';
 
 const App: React.FC = () => {
   return (
@@ -21,6 +22,7 @@ const App: React.FC = () => {
         <FAQ />
       </main>
       <Footer />
+      <WhatsAppButton />
     </div>
   );
 };

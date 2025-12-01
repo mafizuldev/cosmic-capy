@@ -6,6 +6,7 @@ export const SOCIAL_LINKS = {
   twitter: "https://twitter.com",
   telegram: "https://telegram.org",
   dex: "https://dexscreener.com",
+  github: "https://github.com/mafizuldev/cosmic-capy",
 };
 
 export const COLORS = {

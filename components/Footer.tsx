@@ -22,7 +22,7 @@ const Footer: React.FC = () => {
               <a href={SOCIAL_LINKS.telegram} className="bg-white/5 p-3 rounded-full hover:bg-white/10 text-gray-400 hover:text-cyan-400 transition-all">
                 <MessageCircle className="h-5 w-5" />
               </a>
-              <a href="#" className="bg-white/5 p-3 rounded-full hover:bg-white/10 text-gray-400 hover:text-cyan-400 transition-all">
+              <a href={SOCIAL_LINKS.github} target="_blank" rel="noopener noreferrer" className="bg-white/5 p-3 rounded-full hover:bg-white/10 text-gray-400 hover:text-cyan-400 transition-all">
                 <Github className="h-5 w-5" />
               </a>
             </div>
